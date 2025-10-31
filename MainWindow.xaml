@@ -1,0 +1,106 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Регистрация нового пользователя" Height="600" Width="550">
+    <DockPanel>
+
+        <DockPanel DockPanel.Dock="Top" 
+          Background="#86a0bd" Height="40" LastChildFill="False">
+            <Button Content="Главная" Width="100" Margin="5" Padding="10,2" DockPanel.Dock="Left"/>
+            <Button Content="Профиль" Width="100" Margin="5" Padding="10,2" DockPanel.Dock="Left"/>
+            <Button Content="Настройки" Width="100" Margin="5" Padding="10,2" DockPanel.Dock="Left"/>
+            <Button Content="Помощь" Width="100" Margin="5" Padding="10,2" DockPanel.Dock="Left"/>
+        </DockPanel>
+
+        <StatusBar DockPanel.Dock="Bottom" Background="#BBBBBB" Height="30">
+            <StatusBarItem>
+                <Label Content="Готово"/>
+            </StatusBarItem>
+        </StatusBar>
+
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black"   BorderThickness="1" 
+            Margin="0,0,20,0"  Background="White" Width="160" Height="210" VerticalAlignment="Top">
+                <StackPanel VerticalAlignment="Bottom" HorizontalAlignment="Center">
+                    <Button Content="Загрузить фто" 
+                    Width="120" 
+                    FontSize="10"
+                    Margin="10"/>
+                </StackPanel>
+            </Border>
+
+            <StackPanel Grid.Row="0" Grid.Column="1" VerticalAlignment="Top">
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="ФИО:" Width="120" />
+                    <TextBox Width="230"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="Email:" Width="120" />
+                    <TextBox Width="230"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="Телефон:" Width="120"/>
+                    <TextBox Width="230"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="Дата рождения:" Width="120"/>
+                    <DatePicker Width="230" />
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="Пол:" Width="120" VerticalAlignment="Center"/>
+                    <RadioButton Content="Мужской" GroupName="Gender" Margin="0,5,15,0"/>
+                    <RadioButton Content="Женский" GroupName="Gender" Margin="0,5,15,0"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+                    <Label Content="Пароль:" Width="120" />
+                    <PasswordBox Width="230"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <Label Content="Подтверждение пароля:" Width="150" />
+                    <PasswordBox Width="200"/>
+                </StackPanel>
+
+
+            </StackPanel>
+
+
+            <WrapPanel Width="520" Height="190"  Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Background="#F5F5F5" Margin="0,0,0,29"  >
+                <Label Content="* Пароль должен содержать минимум 8 символовв." Foreground="Black"/>
+                <StackPanel Orientation="Horizontal">
+
+                    <Label Content="* Email должен быть в формате name@mail.com." Foreground="Black" Margin="0,5,0,0"/>
+                    <Label Content="* Все поля обязательны." Foreground="Black" Margin="0,5,0,0"/>
+                </StackPanel>
+            </WrapPanel>
+
+
+            <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="2" 
+        HorizontalAlignment="Right"  VerticalAlignment="Bottom"
+        Margin="0,10,0,0">
+                <Button Content="Зарегистрироваться" Width="120" Height="20" VerticalAlignment="Bottom" Margin="0, 0, 10, 0" />
+                <Button Content="Отмена"  Width="120" Height="20"  VerticalAlignment="Bottom" Margin="0, 0, 10, 0"/>
+            </StackPanel>
+
+        </Grid>
+    </DockPanel>
+
+</Window>
